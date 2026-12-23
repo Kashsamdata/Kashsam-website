@@ -57,7 +57,7 @@ function BookAppointment() {
 
   return (
     <div className="overflow-hidden bg-white text-gray-900 selection:bg-blue-600 selection:text-white">
-      <section className="relative overflow-hidden bg-gradient-to-b from-blue-50 via-white to-white pb-20 pt-20 lg:pt-28">
+      <section className="relative overflow-hidden bg-linear-to-b from-blue-50 via-white to-white pb-20 pt-20 lg:pt-28">
         <div className="absolute inset-0 -z-10 pointer-events-none">
           <div className="absolute left-1/3 top-8 h-72 w-72 rounded-full bg-blue-200/30 blur-3xl" />
           <div className="absolute right-8 top-1/4 h-80 w-80 rounded-full bg-indigo-200/30 blur-3xl" />
