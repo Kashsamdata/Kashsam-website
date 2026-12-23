@@ -11,8 +11,6 @@ import Services from './Pages/Services'
 import Contact from './Pages/Contact'
 import BookAppointment from './Pages/BookAppointment'
 import Blog from './Pages/Blog'
-import BlogPost from './Pages/BlogPost'
-import MagazinePublication from './Pages/MagazinePublication'
 import Ourproducts from './Pages/Ourproducts'
 import DataPlatformService from './Componets/DataPlatformService.jsx'
 import ServiceDetail from './Pages/ServiceDetail.jsx'
@@ -50,8 +48,6 @@ function AppLayout() {
             <Route path="/book-appointment" element={<BookAppointment />} />
             <Route path="/appointment" element={<BookAppointment />} />
             <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/magazine-publication" element={<MagazinePublication />} />
-            <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/our-products" element={<Ourproducts />} />
             <Route path="/data-platform-analytics" element={<DataPlatformService />} />
 
