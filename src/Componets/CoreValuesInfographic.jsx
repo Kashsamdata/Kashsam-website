@@ -96,7 +96,7 @@ export default function CoreValuesInfographic() {
                 <p className="text-[11px] font-bold text-blue-700 uppercase tracking-wider mt-1">
                   {item.subtitle}
                 </p>
-                <p className="text-xs text-gray-600 leading-relaxed mt-2 max-w-[210px]">
+                <p className="text-xs text-gray-600 leading-relaxed mt-2 max-w-52.5">
                   {item.detail}
                 </p>
               </div>

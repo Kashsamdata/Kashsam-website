@@ -129,7 +129,7 @@ export default function ServiceDetail({ serviceKey }) {
   return (
     <main className="overflow-hidden bg-white text-slate-900">
       <section className="relative isolate overflow-hidden border-b border-blue-100 bg-[#f4f8ff]">
-        <div className="pointer-events-none absolute -right-32 -top-40 -z-10 h-[30rem] w-[30rem] rounded-full bg-blue-200/50 blur-3xl" />
+        <div className="pointer-events-none absolute -right-32 -top-40 -z-10 h-120 w-120 rounded-full bg-blue-200/50 blur-3xl" />
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:px-10 lg:py-24">
           <div className="max-w-2xl">
             <Link to="/services" className="text-sm font-semibold text-blue-700 hover:text-blue-900">
@@ -165,7 +165,7 @@ export default function ServiceDetail({ serviceKey }) {
           </div>
 
           <div className="relative mx-auto w-full max-w-xl">
-            <div className="absolute -inset-5 rounded-[2rem] bg-blue-200/60 blur-2xl" />
+            <div className="absolute -inset-5 rounded-4xl bg-blue-200/60 blur-2xl" />
             <div className="relative overflow-hidden rounded-3xl border border-blue-100 bg-white p-6 shadow-[0_25px_80px_-30px_rgba(15,45,90,0.28)] sm:p-8">
               <div className="flex items-center justify-between border-b border-slate-100 pb-5">
                 <div>

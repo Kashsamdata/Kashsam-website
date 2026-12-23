@@ -1,9 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Manrope", sans-serif;
   --font-heading: "Plus Jakarta Sans", sans-serif;
+  --font-blog: "Roboto", Arial, sans-serif;
+  --font-blog-heading: "Barlow", Arial, sans-serif;
   --color-brand-bg: #ffffff;
   --color-brand-surface: #f9fafb;
   --color-brand-card: #f3f4f6;
@@ -52,6 +55,16 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
+}
+
+/* Blog typography (Barlow headings, Roboto body); must come after the heading rule above. */
+.font-blog-heading {
+  font-family: var(--font-blog-heading);
+}
+
+/* About Us page: headings in Manrope, like the body text. */
+.about-page :is(h1, h2, h3, h4) {
+  font-family: var(--font-sans);
 }
 
 #root {

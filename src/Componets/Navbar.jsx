@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import {
   Menu,
@@ -174,6 +174,8 @@ const Navbar = () => {
   const isActive = (path) => {
     const currentPath = location.pathname.replace(/\/+$/, '') || '/'
     const targetPath = path.replace(/\/+$/, '') || '/'
+    // Keep "Blog" and "About Us" highlighted on their sub-pages.
+    if (targetPath === '/blog' || targetPath === '/about-us') return currentPath === targetPath || currentPath.startsWith(`${targetPath}/`)
     return currentPath === targetPath
   }
 
@@ -228,7 +230,7 @@ const Navbar = () => {
 
       {/* Mobile Drawer */}
       <div
-        className={`fixed inset-0 z-[100] transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-100 transition-opacity duration-300 md:hidden ${
           isOpen
             ? 'pointer-events-auto opacity-100'
             : 'pointer-events-none opacity-0'

@@ -189,14 +189,14 @@ function Services() {
                   key={service.id}
                   className="group flex h-full flex-col overflow-hidden rounded-[1.6rem] border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-300 hover:shadow-xl hover:shadow-sky-950/10"
                 >
-                  <div className="relative aspect-[16/10] overflow-hidden border-b border-slate-100">
+                  <div className="relative aspect-16/10 overflow-hidden border-b border-slate-100">
                     <img
                       src={service.image}
                       alt={service.title}
                       className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                       loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-slate-950/5 to-transparent" />
+                    <div className="absolute inset-0 bg-linear-to-t from-slate-950/60 via-slate-950/5 to-transparent" />
                     <div className="absolute inset-x-5 bottom-4 flex items-end justify-between gap-3">
                       <span className="rounded-full border border-white/30 bg-slate-950/70 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-white backdrop-blur">
                         {service.badge}
@@ -250,7 +250,7 @@ function Services() {
         </div>
       </section>
 
-      <section className="border-t border-sky-100 bg-gradient-to-br from-sky-50 via-[#FAFAF8] to-white px-5 py-16 sm:px-8 sm:py-20">
+      <section className="border-t border-sky-100 bg-linear-to-br from-sky-50 via-[#FAFAF8] to-white px-5 py-16 sm:px-8 sm:py-20">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 rounded-[1.75rem] border border-sky-100 bg-white/80 p-7 shadow-lg shadow-sky-950/5 sm:p-10 md:flex-row md:items-center md:justify-between lg:p-12">
           <div className="max-w-2xl">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-sky-700">Let’s solve it together</p>

@@ -269,8 +269,8 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="absolute inset-0 z-0 bg-gradient-to-r from-slate-950/85 via-slate-900/65 to-slate-900/35" />
-        <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_top_right,_rgba(59,130,246,0.35),transparent_30%),radial-gradient(circle_at_bottom_left,_rgba(14,165,233,0.2),transparent_35%)]" />
+        <div className="absolute inset-0 z-0 bg-linear-to-r from-slate-950/85 via-slate-900/65 to-slate-900/35" />
+        <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_top_right,rgba(59,130,246,0.35),transparent_30%),radial-gradient(circle_at_bottom_left,rgba(14,165,233,0.2),transparent_35%)]" />
 
         <div className="relative z-10 mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
           <div className="max-w-3xl space-y-8 text-center lg:text-left">
@@ -284,7 +284,7 @@ export default function Home() {
                 WE PROVIDE
               </span>
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-[-0.035em] text-white leading-[1.08]">
-                DATA <span className="font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-cyan-300">SOLUTIONS</span>
+                DATA <span className="font-extrabold text-transparent bg-clip-text bg-linear-to-r from-blue-300 to-cyan-300">SOLUTIONS</span>
               </h1>
             </div>
 
@@ -384,11 +384,11 @@ export default function Home() {
             {/* Visual Image Block */}
             <div className="relative mx-auto w-full max-w-2xl lg:ml-auto">
               <div className="absolute -inset-4 rounded-[2.5rem] bg-sky-200/50 blur-2xl" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2.5 shadow-2xl shadow-sky-950/10">
+              <div className="relative overflow-hidden rounded-4xl border border-white/80 bg-white p-2.5 shadow-2xl shadow-sky-950/10">
                 <img
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=85&fit=crop&auto=format"
                   alt="Kashsam Data Solution global experts working together"
-                  className="h-[340px] w-full rounded-[1.5rem] object-cover sm:h-[420px] lg:h-[480px]"
+                  className="h-85 w-full rounded-3xl object-cover sm:h-105 lg:h-120"
                 />
               </div>
             </div>
@@ -478,7 +478,7 @@ export default function Home() {
                     <p className="text-[10px] font-extrabold uppercase tracking-widest text-[#0284C7]">
                       {value.subtitle}
                     </p>
-                    <p className="pt-1 text-xs font-medium leading-relaxed text-slate-600 max-w-[210px] mx-auto">
+                    <p className="pt-1 text-xs font-medium leading-relaxed text-slate-600 max-w-52.5 mx-auto">
                       {value.description}
                     </p>
                   </div>
@@ -492,7 +492,7 @@ export default function Home() {
       </section>
 
       {/* KashAssist Showcase */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-white via-sky-50/50 to-white py-20 sm:py-24 border-t border-slate-200/80">
+      <section className="relative overflow-hidden bg-linear-to-b from-white via-sky-50/50 to-white py-20 sm:py-24 border-t border-slate-200/80">
         <div className="pointer-events-none absolute -left-32 top-1/4 h-96 w-96 rounded-full bg-sky-200/40 blur-3xl" />
         <div className="pointer-events-none absolute -right-32 bottom-1/4 h-96 w-96 rounded-full bg-emerald-200/30 blur-3xl" />
 
@@ -583,12 +583,12 @@ export default function Home() {
 
             {/* Smartphone Graphic */}
             <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
-              <div className="absolute -inset-4 rounded-[3rem] bg-gradient-to-tr from-sky-300/40 via-emerald-300/30 to-sky-200/40 blur-2xl" />
+              <div className="absolute -inset-4 rounded-[3rem] bg-linear-to-tr from-sky-300/40 via-emerald-300/30 to-sky-200/40 blur-2xl" />
 
-              <div className="relative mx-auto w-[290px] rounded-[2.5rem] border-[8px] border-slate-900 bg-slate-900 p-2 shadow-2xl sm:w-[320px]">
+              <div className="relative mx-auto w-72.5 rounded-[2.5rem] border-8 border-slate-900 bg-slate-900 p-2 shadow-2xl sm:w-xs">
                 <div className="absolute left-1/2 top-3 h-4 w-28 -translate-x-1/2 rounded-full bg-slate-900 z-20" />
 
-                <div className="relative flex h-[520px] flex-col overflow-hidden rounded-[2rem] bg-[#efeae2]">
+                <div className="relative flex h-130 flex-col overflow-hidden rounded-4xl bg-[#efeae2]">
                   <div className="flex items-center gap-3 bg-[#075e54] px-4 pt-7 pb-3 text-white shadow-md">
                     <div className="relative flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#0284C7] font-bold text-sm shadow-xs">
                       KA
@@ -653,7 +653,7 @@ export default function Home() {
       </section>
 
       {/* INFOGRAPHIC VISION & MISSION SECTION */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-white via-sky-50/40 to-white py-20 sm:py-28 border-t border-slate-200/80">
+      <section className="relative overflow-hidden bg-linear-to-b from-white via-sky-50/40 to-white py-20 sm:py-28 border-t border-slate-200/80">
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
           <div className="mx-auto mb-16 max-w-3xl text-center">
@@ -670,14 +670,14 @@ export default function Home() {
 
           <div className="relative my-12 max-w-4xl mx-auto">
 
-            <div className="hidden sm:block absolute top-[110px] left-[25%] right-[25%] h-[2px] bg-slate-200/80 z-0" />
+            <div className="hidden sm:block absolute top-27.5 left-[25%] right-[25%] h-0.5 bg-slate-200/80 z-0" />
 
             <div className="grid gap-12 sm:grid-cols-2 sm:gap-12 items-start relative z-10">
 
               {/* CIRCLE 1: OUR VISION */}
               <div className="flex flex-col items-center text-center group">
                 <div className="relative flex items-center justify-center">
-                  <div className="w-44 h-30 rounded-t-full border-[14px] border-b-0 border-[#0284C7] bg-transparent flex items-center justify-center transition-transform duration-500 group-hover:scale-105 shadow-xs">
+                  <div className="w-44 h-30 rounded-t-full border-14 border-b-0 border-[#0284C7] bg-transparent flex items-center justify-center transition-transform duration-500 group-hover:scale-105 shadow-xs">
                     <div className="w-26 h-26 rounded-full bg-white shadow-xl flex items-center justify-center border border-slate-100 transform translate-y-3">
                       <Eye size={38} className="text-[#0284C7]" />
                     </div>
@@ -701,7 +701,7 @@ export default function Home() {
               {/* CIRCLE 2: OUR MISSION */}
               <div className="flex flex-col items-center text-center group">
                 <div className="relative flex items-center justify-center">
-                  <div className="w-44 h-30 rounded-b-full border-[14px] border-t-0 border-slate-900 bg-transparent flex items-center justify-center transition-transform duration-500 group-hover:scale-105 shadow-xs">
+                  <div className="w-44 h-30 rounded-b-full border-14 border-t-0 border-slate-900 bg-transparent flex items-center justify-center transition-transform duration-500 group-hover:scale-105 shadow-xs">
                     <div className="w-26 h-26 rounded-full bg-white shadow-xl flex items-center justify-center border border-slate-100 transform -translate-y-3">
                       <Target size={38} className="text-slate-900" />
                     </div>

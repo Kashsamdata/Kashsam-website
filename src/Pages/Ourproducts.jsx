@@ -19,7 +19,7 @@ export default function OurProducts() {
       {/* =====================================================
           HERO
       ===================================================== */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-blue-50 via-white to-white">
+      <section className="relative overflow-hidden bg-linear-to-b from-blue-50 via-white to-white">
 
         <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
         <div className="absolute -left-32 top-80 h-80 w-80 rounded-full bg-cyan-100/40 blur-3xl" />

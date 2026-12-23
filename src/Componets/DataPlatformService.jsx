@@ -61,7 +61,7 @@ export default function DataPlatformAnalytics() {
     <main className="overflow-hidden bg-[#FAFAF8] text-slate-900 font-sans">
       {/* Hero section */}
       <section className="relative isolate">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_left,_rgba(186,230,253,0.55),transparent_48%),linear-gradient(135deg,#fcfdfd_0%,#f1f8fe_55%,#ffffff_100%)]" />
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_left,rgba(186,230,253,0.55),transparent_48%),linear-gradient(135deg,#fcfdfd_0%,#f1f8fe_55%,#ffffff_100%)]" />
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.05fr_.95fr] lg:gap-16 lg:px-10 lg:py-24">
           <div>
             {/* Tagline pill */}
@@ -109,11 +109,11 @@ export default function DataPlatformAnalytics() {
           {/* Hero Image Block */}
           <div className="relative mx-auto w-full max-w-2xl lg:ml-auto">
             <div className="absolute -inset-4 rounded-[2.5rem] bg-sky-200/50 blur-2xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/80 bg-white p-2.5 shadow-2xl shadow-sky-950/10">
+            <div className="relative overflow-hidden rounded-4xl border border-white/80 bg-white p-2.5 shadow-2xl shadow-sky-950/10">
               <img
                 src="/images/data-analytics-hero.png"
                 alt="Business professional reviewing data analytics"
-                className="h-[340px] w-full rounded-[1.5rem] object-cover sm:h-[440px] lg:h-[510px]"
+                className="h-85 w-full rounded-3xl object-cover sm:h-110 lg:h-127.5"
               />
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function DataPlatformAnalytics() {
 
       {/* Offerings */}
       <section id="key-offerings" className="relative bg-[#F8FAFC] py-20 sm:py-24">
-        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-sky-100/50 to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-40 bg-linear-to-b from-sky-100/50 to-transparent" />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="mx-auto mb-14 max-w-3xl text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-sky-200 bg-white px-4 py-2 text-[11px] font-bold uppercase tracking-[0.2em] text-sky-800">
@@ -177,7 +177,7 @@ export default function DataPlatformAnalytics() {
       {/* Consultation CTA */}
       <section className="px-5 py-16 sm:px-8 sm:py-20 lg:px-10">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-[#0F172A] px-7 py-12 sm:px-12 sm:py-14 lg:px-16">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(56,189,248,0.25),transparent_40%),radial-gradient(circle_at_bottom_left,_rgba(14,165,233,0.18),transparent_40%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(56,189,248,0.25),transparent_40%),radial-gradient(circle_at_bottom_left,rgba(14,165,233,0.18),transparent_40%)]" />
           <div className="absolute right-12 top-0 hidden h-full w-px bg-white/10 lg:block" />
           <div className="relative grid items-center gap-8 lg:grid-cols-[1fr_auto]">
             <div>

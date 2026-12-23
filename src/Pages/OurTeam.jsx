@@ -1,70 +1,5 @@
-import React from 'react';
-
-const teamDepartments = [
-  {
-    department: 'Our Management',
-    members: [
-      { name: 'Gurbir Singh Bhatia', role: 'Founder and Managing Director', linkedin: 'https://www.linkedin.com/in/gurbir/' },
-      { name: 'Harish Kumar Gandhi', role: 'Chief Mentor', linkedin: 'https://www.linkedin.com/in/dr-harish-gandhi-947b4982' },
-      { name: 'Pankaj Dua', role: 'Advisor & Consultant', linkedin: 'https://www.linkedin.com/in/pankaj-dua-142b9a48/' },
-      { name: 'Tarun Thareja', role: 'Advisor & Consultant', linkedin: 'https://www.linkedin.com/in/tarun-thareja-40064848' },
-      { name: 'Rahul Sinha', role: 'Advisor Overseas Business', linkedin: '' }
-    ]
-  },
-  {
-    department: 'IoT Services & Product',
-    members: [
-      { name: 'Abhijit Natu', role: 'India Delivery Head', linkedin: '' },
-      { name: 'Ajay Batra', role: 'Head IoT', linkedin: 'https://www.linkedin.com/in/ajay-batra-515b501a6/' },
-      { name: 'Abhishek Vashisht', role: 'IoT Data Expert', linkedin: 'https://www.linkedin.com/in/abhishekvashisht097' }
-    ]
-  },
-  {
-    department: 'Infrastructure Management',
-    members: [
-      { name: 'Ramanath Raiguru', role: 'Head Infra & IT', linkedin: 'https://www.linkedin.com/in/ramnathh-raiguruu-977a7221/' },
-      { name: 'Sohan Silotri', role: 'IT Lead', linkedin: '' },
-      { name: 'Abhijeet Gaikwad', role: 'IT Support Engineer', linkedin: '' },
-      { name: 'Anand Kumar', role: 'IT Support Engineer', linkedin: '' }
-    ]
-  },
-  {
-    department: 'Data Analytics Services & Product',
-    members: [
-      { name: 'Balaji P', role: 'Vice President Analytics', linkedin: '' },
-      { name: 'Sanjeev E', role: 'ETL Engineer', linkedin: '' },
-      { name: 'Prajwal', role: 'Data Scientist', linkedin: '' },
-      { name: 'Jigya Keertanaa', role: 'AI Expert', linkedin: '' },
-      { name: 'Munvar Noor', role: 'Visualization Expert - Tableau', linkedin: '' },
-      { name: 'Prasath', role: 'Visualization Expert Power BI', linkedin: '' },
-      { name: 'Anurag', role: 'Data Engineer', linkedin: '' }
-    ]
-  },
-  {
-    department: 'Enterprise Application',
-    members: [
-      { name: 'Hemanth Lad', role: 'Head Enterprise Business', linkedin: '' },
-      { name: 'Nippun Gupta', role: 'SAP Practice Head', linkedin: '' },
-      { name: 'Shree Bhagwan', role: 'MS .Business Central', linkedin: '' },
-      { name: 'Durga Devi', role: 'Team Leader', linkedin: '' },
-      { name: 'Richa Tripathi', role: 'Developer – ASP, C#, XML', linkedin: '' }
-    ]
-  },
-  {
-    department: 'Digital',
-    members: [
-      { name: 'Narendra Singh', role: 'Developer', linkedin: '' },
-      { name: 'Gurnoor Singh', role: 'Trainee', linkedin: '' }
-    ]
-  },
-  {
-    department: 'Sales and Support Organization',
-    members: [
-      { name: 'Sanya Chakarvarti', role: 'Business Development manager', linkedin: '' },
-      { name: 'Amanpreet Kaur', role: 'HR Manager & Counselling Psychologist Consultant', linkedin: '' }
-    ]
-  }
-];
+import { useState } from 'react';
+import { teamDepartments } from '../data/team';
 
 // Helper to get initials for placeholder avatars
 const getInitials = (name) => {
@@ -75,6 +10,24 @@ const getInitials = (name) => {
     .substring(0, 2)
     .toUpperCase();
 };
+
+function Avatar({ member, styles }) {
+  const [failed, setFailed] = useState(false);
+  if (!member.photo || failed) {
+    return <div style={styles.avatarPlaceholder}>{getInitials(member.name)}</div>;
+  }
+  return (
+    <div style={{ ...styles.avatarPlaceholder, padding: '3px', overflow: 'hidden' }}>
+      <img
+        src={member.photo}
+        alt={member.name}
+        loading="lazy"
+        onError={() => setFailed(true)}
+        style={{ width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover', display: 'block' }}
+      />
+    </div>
+  );
+}
 
 export default function OurTeam() {
   const styles = {
@@ -173,23 +126,6 @@ export default function OurTeam() {
       marginBottom: '18px',
       border: '2px solid #bae6fd',
     },
-    linkedinBtn: {
-      position: 'absolute',
-      top: '16px',
-      right: '16px',
-      width: '32px',
-      height: '32px',
-      backgroundColor: '#f1f5f9',
-      color: '#0a66c2',
-      borderRadius: '50%',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      fontSize: '13px',
-      fontWeight: 'bold',
-      textDecoration: 'none',
-      transition: 'all 0.2s ease',
-    },
     name: {
       fontSize: '17px',
       fontWeight: '700',
@@ -238,31 +174,9 @@ export default function OurTeam() {
                     e.currentTarget.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02)';
                   }}
                 >
-                  {/* LinkedIn Badge */}
-                  {member.linkedin && (
-                    <a 
-                      href={member.linkedin} 
-                      target="_blank" 
-                      rel="noopener noreferrer" 
-                      style={styles.linkedinBtn} 
-                      title="LinkedIn Profile"
-                      onMouseEnter={(e) => {
-                        e.currentTarget.style.backgroundColor = '#0a66c2';
-                        e.currentTarget.style.color = '#ffffff';
-                      }}
-                      onMouseLeave={(e) => {
-                        e.currentTarget.style.backgroundColor = '#f1f5f9';
-                        e.currentTarget.style.color = '#0a66c2';
-                      }}
-                    >
-                      in
-                    </a>
-                  )}
 
-                  {/* Placeholder Avatar Space with Initials */}
-                  <div style={styles.avatarPlaceholder}>
-                    {getInitials(member.name)}
-                  </div>
+                  {/* Photo, or initials if there is no photo / it fails to load */}
+                  <Avatar member={member} styles={styles} />
 
                   {/* Member Details */}
                   <h3 style={styles.name}>{member.name}</h3>

@@ -43,9 +43,9 @@ function Contact() {
     <div className="overflow-hidden bg-white text-gray-950 selection:bg-blue-600 selection:text-white">
 
       {/* ================= HERO SECTION (CENTER ALIGNED) ================= */}
-      <section className="relative pt-24 pb-20 lg:pt-36 lg:pb-28 bg-gradient-to-b from-blue-50/60 via-blue-50/20 to-white border-b border-gray-100">
+      <section className="relative pt-24 pb-20 lg:pt-36 lg:pb-28 bg-linear-to-b from-blue-50/60 via-blue-50/20 to-white border-b border-gray-100">
         <div className="absolute inset-0 z-0 opacity-40 pointer-events-none overflow-hidden">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-blue-400/10 blur-[120px] rounded-full" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-87.5 bg-blue-400/10 blur-[120px] rounded-full" />
         </div>
         
         <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
@@ -59,7 +59,7 @@ function Contact() {
           </p>
           
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-gray-950 leading-[1.15]">
-            Get in Touch <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-600">With Us!</span>
+            Get in Touch <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-700 via-blue-600 to-indigo-600">With Us!</span>
           </h1>
           
           <p className="mt-6 text-base sm:text-lg text-gray-600 leading-relaxed font-normal max-w-2xl mx-auto">
@@ -202,8 +202,8 @@ function Contact() {
             <div className="lg:col-span-5 space-y-6">
               
               {/* Direct Info Card */}
-              <div className="bg-gradient-to-br from-blue-950 via-gray-950 to-gray-900 text-white rounded-3xl p-8 sm:p-10 shadow-2xl relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]" />
+              <div className="bg-linear-to-br from-blue-950 via-gray-950 to-gray-900 text-white rounded-3xl p-8 sm:p-10 shadow-2xl relative overflow-hidden">
+                <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] bg-size-[16px_16px]" />
                 
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 px-3.5 py-1 text-xs font-semibold text-blue-200 mb-6">
                   Direct Reach
